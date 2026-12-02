@@ -1,206 +1,206 @@
 {
-  "generatedAt": "2026-12-02 01:26:57 UTC",
-  "referenceDate": "2026-11-30",
+  "generatedAt": "2026-12-02 16:58:30 UTC",
+  "referenceDate": "2026-12-02",
   "topGainers": [
     {
-      "symbol": "BE",
-      "name": "Bloom Energy",
+      "symbol": "MRNA",
+      "name": "Moderna",
+      "sector": "Health Care",
+      "lastPrice": 254.72,
+      "changePct": 6.79
+    },
+    {
+      "symbol": "CRL",
+      "name": "Charles River Laboratories",
+      "sector": "Health Care",
+      "lastPrice": 362.67,
+      "changePct": 5.18
+    },
+    {
+      "symbol": "IQV",
+      "name": "IQVIA",
+      "sector": "Health Care",
+      "lastPrice": 264.99,
+      "changePct": 4.99
+    },
+    {
+      "symbol": "CHTR",
+      "name": "Charter Communications",
+      "sector": "Communication Services",
+      "lastPrice": 153.57,
+      "changePct": 4.57
+    },
+    {
+      "symbol": "PWR",
+      "name": "Quanta Services",
       "sector": "Industrials",
-      "lastPrice": 192.42,
-      "changePct": 18.03
+      "lastPrice": 680.84,
+      "changePct": 4.35
     },
     {
-      "symbol": "STX",
-      "name": "Seagate Technology",
-      "sector": "Information Technology",
-      "lastPrice": 563.59,
-      "changePct": 10.58
+      "symbol": "ILMN",
+      "name": "Illumina, Inc.",
+      "sector": "Health Care",
+      "lastPrice": 216.94,
+      "changePct": 4.12
     },
     {
-      "symbol": "PANW",
-      "name": "Palo Alto Networks",
-      "sector": "Information Technology",
-      "lastPrice": 403.96,
-      "changePct": 10.14
+      "symbol": "HUM",
+      "name": "Humana",
+      "sector": "Health Care",
+      "lastPrice": 427.11,
+      "changePct": 4.01
     },
     {
-      "symbol": "WDC",
-      "name": "Western Digital",
-      "sector": "Information Technology",
-      "lastPrice": 321.63,
-      "changePct": 10.11
-    },
-    {
-      "symbol": "COHR",
-      "name": "Coherent Corp.",
-      "sector": "Information Technology",
-      "lastPrice": 242.64,
-      "changePct": 8.42
-    },
-    {
-      "symbol": "CRWD",
-      "name": "CrowdStrike",
-      "sector": "Information Technology",
-      "lastPrice": 235.24,
-      "changePct": 8.31
-    },
-    {
-      "symbol": "FLEX",
-      "name": "Flex Ltd.",
-      "sector": "Information Technology",
-      "lastPrice": 75.27,
-      "changePct": 7.88
-    },
-    {
-      "symbol": "CIEN",
-      "name": "Ciena",
-      "sector": "Information Technology",
-      "lastPrice": 276.41,
-      "changePct": 7.73
+      "symbol": "AMGN",
+      "name": "Amgen",
+      "sector": "Health Care",
+      "lastPrice": 484.83,
+      "changePct": 3.9
     }
   ],
   "topLosers": [
     {
-      "symbol": "LULU",
-      "name": "Lululemon Athletica",
-      "sector": "Consumer Discretionary",
-      "lastPrice": 101.06,
-      "changePct": -6.43
-    },
-    {
-      "symbol": "LVS",
-      "name": "Las Vegas Sands",
-      "sector": "Consumer Discretionary",
-      "lastPrice": 38.77,
-      "changePct": -5.78
-    },
-    {
-      "symbol": "CDW",
-      "name": "CDW Corporation",
-      "sector": "Information Technology",
-      "lastPrice": 170.07,
-      "changePct": -5.04
-    },
-    {
-      "symbol": "QCOM",
-      "name": "Qualcomm",
-      "sector": "Information Technology",
-      "lastPrice": 170.73,
-      "changePct": -4.76
-    },
-    {
-      "symbol": "FISV",
-      "name": "Fiserv",
-      "sector": "Financials",
-      "lastPrice": 58.59,
-      "changePct": -4.72
-    },
-    {
-      "symbol": "HPQ",
-      "name": "HP Inc.",
-      "sector": "Information Technology",
-      "lastPrice": 30.66,
-      "changePct": -4.63
-    },
-    {
-      "symbol": "CSGP",
-      "name": "CoStar Group",
+      "symbol": "ARE",
+      "name": "Alexandria Real Estate Equities",
       "sector": "Real Estate",
-      "lastPrice": 33.34,
-      "changePct": -4.52
+      "lastPrice": 40.06,
+      "changePct": -8.85
     },
     {
-      "symbol": "LEN",
-      "name": "Lennar",
+      "symbol": "SWKS",
+      "name": "Skyworks Solutions",
+      "sector": "Information Technology",
+      "lastPrice": 78.2,
+      "changePct": -7.29
+    },
+    {
+      "symbol": "NTAP",
+      "name": "NetApp",
+      "sector": "Information Technology",
+      "lastPrice": 167.27,
+      "changePct": -6.94
+    },
+    {
+      "symbol": "F",
+      "name": "Ford Motor Company",
       "sector": "Consumer Discretionary",
-      "lastPrice": 82.28,
-      "changePct": -4.43
+      "lastPrice": 11.77,
+      "changePct": -4.42
+    },
+    {
+      "symbol": "NUE",
+      "name": "Nucor",
+      "sector": "Materials",
+      "lastPrice": 257.39,
+      "changePct": -4.26
+    },
+    {
+      "symbol": "INTC",
+      "name": "Intel",
+      "sector": "Information Technology",
+      "lastPrice": 60.17,
+      "changePct": -3.79
+    },
+    {
+      "symbol": "LRCX",
+      "name": "Lam Research",
+      "sector": "Information Technology",
+      "lastPrice": 199.79,
+      "changePct": -3.55
+    },
+    {
+      "symbol": "MCHP",
+      "name": "Microchip Technology",
+      "sector": "Information Technology",
+      "lastPrice": 62.13,
+      "changePct": -3.55
     }
   ],
   "sectorPerformance": [
     {
-      "name": "Information Technology",
-      "avgChangePct": 1.75,
-      "gainers": 48,
-      "losers": 27,
-      "total": 75
+      "name": "Health Care",
+      "avgChangePct": 1.63,
+      "gainers": 54,
+      "losers": 6,
+      "total": 60
+    },
+    {
+      "name": "Utilities",
+      "avgChangePct": 1.31,
+      "gainers": 31,
+      "losers": 0,
+      "total": 31
+    },
+    {
+      "name": "Consumer Staples",
+      "avgChangePct": 1.25,
+      "gainers": 31,
+      "losers": 2,
+      "total": 33
     },
     {
       "name": "Energy",
-      "avgChangePct": 1.12,
+      "avgChangePct": 1.1,
       "gainers": 17,
       "losers": 4,
       "total": 21
     },
     {
+      "name": "Financials",
+      "avgChangePct": 1.02,
+      "gainers": 70,
+      "losers": 6,
+      "total": 76
+    },
+    {
+      "name": "Industrials",
+      "avgChangePct": 0.63,
+      "gainers": 61,
+      "losers": 22,
+      "total": 83
+    },
+    {
+      "name": "Real Estate",
+      "avgChangePct": 0.23,
+      "gainers": 26,
+      "losers": 4,
+      "total": 30
+    },
+    {
       "name": "Communication Services",
-      "avgChangePct": 0.94,
+      "avgChangePct": 0.14,
       "gainers": 13,
       "losers": 9,
       "total": 22
     },
     {
-      "name": "Industrials",
-      "avgChangePct": 0.32,
-      "gainers": 39,
-      "losers": 44,
-      "total": 83
-    },
-    {
-      "name": "Utilities",
-      "avgChangePct": -0.34,
-      "gainers": 7,
-      "losers": 23,
-      "total": 31
-    },
-    {
-      "name": "Health Care",
-      "avgChangePct": -0.42,
-      "gainers": 23,
-      "losers": 37,
-      "total": 60
-    },
-    {
-      "name": "Materials",
-      "avgChangePct": -0.71,
-      "gainers": 3,
-      "losers": 21,
-      "total": 24
-    },
-    {
-      "name": "Financials",
-      "avgChangePct": -0.72,
-      "gainers": 16,
-      "losers": 60,
-      "total": 76
-    },
-    {
       "name": "Consumer Discretionary",
-      "avgChangePct": -1.07,
-      "gainers": 15,
-      "losers": 32,
+      "avgChangePct": 0.07,
+      "gainers": 22,
+      "losers": 25,
       "total": 47
     },
     {
-      "name": "Real Estate",
-      "avgChangePct": -1.12,
-      "gainers": 3,
-      "losers": 27,
-      "total": 30
+      "name": "Materials",
+      "avgChangePct": -0.06,
+      "gainers": 12,
+      "losers": 12,
+      "total": 24
     },
     {
-      "name": "Consumer Staples",
-      "avgChangePct": -1.62,
-      "gainers": 4,
-      "losers": 29,
-      "total": 33
+      "name": "Information Technology",
+      "avgChangePct": -0.86,
+      "gainers": 22,
+      "losers": 52,
+      "total": 74
     }
   ],
-  "marketMood": "bearish",
+  "marketMood": "bullish",
   "stats": {
-    "gainers": 188,
-    "losers": 313,
-    "neutral": 1,
-    "total": 502
+    "gainers": 359,
+    "losers": 142,
+    "neutral": 0,
+    "total": 501
   }
 }
