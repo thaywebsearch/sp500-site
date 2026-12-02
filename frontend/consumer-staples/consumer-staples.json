@@ -1,7 +1,7 @@
 {
   "sector": "Consumer Staples",
   "count": 34,
-  "generatedAt": "2026-11-30",
+  "generatedAt": "2026-12-02",
   "source": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
   "companies": [
     {
@@ -13,9 +13,9 @@
       "dateAdded": "1957-03-04",
       "cik": 764180,
       "founded": "1985",
-      "marketCap": 126521008128,
+      "marketCap": 125822369792,
       "marketCapClassification": "Large",
-      "dividendYield": 5.77,
+      "dividendYield": 5.81,
       "hasDividend": "Sim"
     },
     {
@@ -27,9 +27,9 @@
       "dateAdded": "1957-03-04",
       "cik": 7084,
       "founded": "1902",
-      "marketCap": 32053157888,
+      "marketCap": 32295876608,
       "marketCapClassification": "Large",
-      "dividendYield": 3.07,
+      "dividendYield": 3.1,
       "hasDividend": "Sim"
     },
     {
@@ -41,9 +41,9 @@
       "dateAdded": "1982-10-31",
       "cik": 14693,
       "founded": "1870",
-      "marketCap": 13157932032,
+      "marketCap": 13137283072,
       "marketCapClassification": "Large",
-      "dividendYield": 3.22,
+      "dividendYield": 3.33,
       "hasDividend": "Sim"
     },
     {
@@ -55,9 +55,9 @@
       "dateAdded": "2023-03-15",
       "cik": 1996862,
       "founded": "1818",
-      "marketCap": 17377353728,
+      "marketCap": 17709758464,
       "marketCapClassification": "Large",
-      "dividendYield": 3.15,
+      "dividendYield": 3.22,
       "hasDividend": "Sim"
     },
     {
@@ -69,9 +69,9 @@
       "dateAdded": "2026-04-09",
       "cik": 726958,
       "founded": "1967",
-      "marketCap": 24920762368,
+      "marketCap": 25559803904,
       "marketCapClassification": "Large",
-      "dividendYield": 0.36,
+      "dividendYield": 0.38,
       "hasDividend": "Sim"
     },
     {
@@ -83,9 +83,9 @@
       "dateAdded": "2015-12-29",
       "cik": 313927,
       "founded": "1847",
-      "marketCap": 26237913088,
+      "marketCap": 26183034880,
       "marketCapClassification": "Large",
-      "dividendYield": 1.09,
+      "dividendYield": 1.1,
       "hasDividend": "Sim"
     },
     {
@@ -97,9 +97,9 @@
       "dateAdded": "1969-03-31",
       "cik": 21076,
       "founded": "1913",
-      "marketCap": 13475224576,
+      "marketCap": 13194163200,
       "marketCapClassification": "Large",
-      "dividendYield": 4.49,
+      "dividendYield": 4.48,
       "hasDividend": "Sim"
     },
     {
@@ -111,9 +111,9 @@
       "dateAdded": "1957-03-04",
       "cik": 21344,
       "founded": "1886",
-      "marketCap": 414423744512,
+      "marketCap": 404292796416,
       "marketCapClassification": "Mega",
-      "dividendYield": 2.18,
+      "dividendYield": 2.21,
       "hasDividend": "Sim"
     },
     {
@@ -125,9 +125,9 @@
       "dateAdded": "1957-03-04",
       "cik": 21665,
       "founded": "1806",
-      "marketCap": 78395064320,
+      "marketCap": 77202685952,
       "marketCapClassification": "Large",
-      "dividendYield": 2.13,
+      "dividendYield": 2.15,
       "hasDividend": "Sim"
     },
     {
@@ -139,9 +139,9 @@
       "dateAdded": "2005-07-01",
       "cik": 16918,
       "founded": "1945",
-      "marketCap": 23632162816,
+      "marketCap": 24300599296,
       "marketCapClassification": "Large",
-      "dividendYield": 2.92,
+      "dividendYield": 2.96,
       "hasDividend": "Sim"
     },
     {
@@ -153,7 +153,7 @@
       "dateAdded": "1993-10-01",
       "cik": 909832,
       "founded": "1976",
-      "marketCap": 479999885312,
+      "marketCap": 477276930048,
       "marketCapClassification": "Mega",
       "dividendYield": 0.54,
       "hasDividend": "Sim"
@@ -167,9 +167,9 @@
       "dateAdded": "2012-12-03",
       "cik": 29534,
       "founded": "1939",
-      "marketCap": 30341425152,
+      "marketCap": 29657511936,
       "marketCapClassification": "Large",
-      "dividendYield": 1.7,
+      "dividendYield": 1.71,
       "hasDividend": "Sim"
     },
     {
@@ -181,7 +181,7 @@
       "dateAdded": "2011-12-19",
       "cik": 935703,
       "founded": "1986",
-      "marketCap": 27125657600,
+      "marketCap": 26510264320,
       "marketCapClassification": "Large",
       "dividendYield": null,
       "hasDividend": "Não"
@@ -195,9 +195,9 @@
       "dateAdded": "2006-01-05",
       "cik": 1001250,
       "founded": "1946",
-      "marketCap": 41468719104,
+      "marketCap": 42197004288,
       "marketCapClassification": "Large",
-      "dividendYield": 1.25,
+      "dividendYield": 1.22,
       "hasDividend": "Sim"
     },
     {
@@ -209,9 +209,9 @@
       "dateAdded": "1957-03-04",
       "cik": 40704,
       "founded": "1856",
-      "marketCap": 18457399296,
+      "marketCap": 17965486080,
       "marketCapClassification": "Large",
-      "dividendYield": 6.81,
+      "dividendYield": 7.1,
       "hasDividend": "Sim"
     },
     {
@@ -223,9 +223,9 @@
       "dateAdded": "1957-03-04",
       "cik": 47111,
       "founded": "1894",
-      "marketCap": 35770486784,
+      "marketCap": 35308232704,
       "marketCapClassification": "Large",
-      "dividendYield": 3.18,
+      "dividendYield": 3.26,
       "hasDividend": "Sim"
     },
     {
@@ -237,9 +237,9 @@
       "dateAdded": "2009-03-04",
       "cik": 48465,
       "founded": "1891",
-      "marketCap": 12272822272,
+      "marketCap": 12217787392,
       "marketCapClassification": "Large",
-      "dividendYield": 5.19,
+      "dividendYield": 5.3,
       "hasDividend": "Sim"
     },
     {
@@ -265,9 +265,9 @@
       "dateAdded": "2022-06-21",
       "cik": 1418135,
       "founded": "1981",
-      "marketCap": 48032108544,
+      "marketCap": 49109958656,
       "marketCapClassification": "Large",
-      "dividendYield": 2.6,
+      "dividendYield": 2.7,
       "hasDividend": "Sim"
     },
     {
@@ -279,9 +279,9 @@
       "dateAdded": "1957-03-04",
       "cik": 55785,
       "founded": "1872",
-      "marketCap": 65675530240,
+      "marketCap": 65933279232,
       "marketCapClassification": "Large",
-      "dividendYield": 4.69,
+      "dividendYield": 4.75,
       "hasDividend": "Sim"
     },
     {
@@ -293,9 +293,9 @@
       "dateAdded": "2015-07-06",
       "cik": 1637459,
       "founded": "2015 (1869)",
-      "marketCap": 30350059520,
+      "marketCap": 29370796032,
       "marketCapClassification": "Large",
-      "dividendYield": 6.04,
+      "dividendYield": 6.31,
       "hasDividend": "Sim"
     },
     {
@@ -307,9 +307,9 @@
       "dateAdded": "1957-03-04",
       "cik": 56873,
       "founded": "1883",
-      "marketCap": 39755476992,
+      "marketCap": 39161933824,
       "marketCapClassification": "Large",
-      "dividendYield": 2.25,
+      "dividendYield": 2.33,
       "hasDividend": "Sim"
     },
     {
@@ -321,9 +321,9 @@
       "dateAdded": "2003-03-20",
       "cik": 63754,
       "founded": "1889",
-      "marketCap": 12947382272,
+      "marketCap": 13098058752,
       "marketCapClassification": "Large",
-      "dividendYield": 4.11,
+      "dividendYield": 4.24,
       "hasDividend": "Sim"
     },
     {
@@ -335,9 +335,9 @@
       "dateAdded": "2012-10-02",
       "cik": 1103982,
       "founded": "2012",
-      "marketCap": 84798504960,
+      "marketCap": 84190912512,
       "marketCapClassification": "Large",
-      "dividendYield": 3.07,
+      "dividendYield": 3.11,
       "hasDividend": "Sim"
     },
     {
@@ -349,7 +349,7 @@
       "dateAdded": "2012-06-28",
       "cik": 865752,
       "founded": "2012 (1935)",
-      "marketCap": 82313371648,
+      "marketCap": 83115958272,
       "marketCapClassification": "Large",
       "dividendYield": null,
       "hasDividend": "Não"
@@ -363,9 +363,9 @@
       "dateAdded": "1957-03-04",
       "cik": 77476,
       "founded": "1898",
-      "marketCap": 193710653440,
+      "marketCap": 192528056320,
       "marketCapClassification": "Large",
-      "dividendYield": 4.09,
+      "dividendYield": 4.16,
       "hasDividend": "Sim"
     },
     {
@@ -377,9 +377,9 @@
       "dateAdded": "2008-03-31",
       "cik": 1413329,
       "founded": "2008 (1847)",
-      "marketCap": 285701570560,
+      "marketCap": 280152768512,
       "marketCapClassification": "Mega",
-      "dividendYield": 3.41,
+      "dividendYield": 3.5,
       "hasDividend": "Sim"
     },
     {
@@ -391,7 +391,7 @@
       "dateAdded": "1957-03-04",
       "cik": 80424,
       "founded": "1837",
-      "marketCap": 400779444224,
+      "marketCap": 398705033216,
       "marketCapClassification": "Mega",
       "dividendYield": 2.52,
       "hasDividend": "Sim"
@@ -405,9 +405,9 @@
       "dateAdded": "2008-11-06",
       "cik": 91419,
       "founded": "1897",
-      "marketCap": 13859825664,
+      "marketCap": 13803141120,
       "marketCapClassification": "Large",
-      "dividendYield": 3.53,
+      "dividendYield": 3.43,
       "hasDividend": "Sim"
     },
     {
@@ -419,9 +419,9 @@
       "dateAdded": "1986-12-31",
       "cik": 96021,
       "founded": "1969",
-      "marketCap": 40544796672,
+      "marketCap": 39721328640,
       "marketCapClassification": "Large",
-      "dividendYield": 2.64,
+      "dividendYield": 2.7,
       "hasDividend": "Sim"
     },
     {
@@ -435,7 +435,7 @@
       "founded": "1902",
       "marketCap": 77545676800,
       "marketCapClassification": "Large",
-      "dividendYield": 2.7,
+      "dividendYield": 2.71,
       "hasDividend": "Sim"
     },
     {
@@ -447,9 +447,9 @@
       "dateAdded": "2005-08-10",
       "cik": 100493,
       "founded": "1935",
-      "marketCap": 21695066112,
+      "marketCap": 21240285184,
       "marketCapClassification": "Large",
-      "dividendYield": 3.29,
+      "dividendYield": 3.31,
       "hasDividend": "Sim"
     },
     {
@@ -461,9 +461,9 @@
       "dateAdded": "2026-10-01",
       "cik": 2128626,
       "founded": "2026",
-      "marketCap": 46077276160,
+      "marketCap": 45009588224,
       "marketCapClassification": "Large",
-      "dividendYield": 0.74,
+      "dividendYield": 0.77,
       "hasDividend": "Sim"
     },
     {
@@ -475,11 +475,11 @@
       "dateAdded": "1982-08-31",
       "cik": 104169,
       "founded": "1962",
-      "marketCap": 1029616304128,
+      "marketCap": 1010362548224,
       "marketCapClassification": "Mega",
-      "dividendYield": 0.74,
+      "dividendYield": 0.76,
       "hasDividend": "Sim"
     }
   ],
-  "liveUpdatedAt": "2026-11-30 18:33:38 +0000"
+  "liveUpdatedAt": "2026-12-02 01:26:19 +0000"
 }
