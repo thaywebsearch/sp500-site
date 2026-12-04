@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03 21:07:45 UTC",
+  "generatedAt": "2026-12-04 10:45:58 UTC",
   "referenceDate": "2026-12-03",
   "topGainers": [
     {
@@ -31,6 +31,13 @@
       "changePct": 13.53
     },
     {
+      "symbol": "SNDK",
+      "name": "Sandisk",
+      "sector": "Information Technology",
+      "lastPrice": 101.12,
+      "changePct": 12.27
+    },
+    {
       "symbol": "FTNT",
       "name": "Fortinet",
       "sector": "Information Technology",
@@ -48,15 +55,8 @@
       "symbol": "IBM",
       "name": "IBM",
       "sector": "Information Technology",
-      "lastPrice": 274.86,
-      "changePct": 8.79
-    },
-    {
-      "symbol": "MCHP",
-      "name": "Microchip Technology",
-      "sector": "Information Technology",
-      "lastPrice": 66.83,
-      "changePct": 8.09
+      "lastPrice": 274.67,
+      "changePct": 8.71
     }
   ],
   "topLosers": [
@@ -106,24 +106,24 @@
       "symbol": "GDDY",
       "name": "GoDaddy",
       "sector": "Information Technology",
-      "lastPrice": 98.19,
-      "changePct": -4.94
+      "lastPrice": 98.15,
+      "changePct": -4.99
     },
     {
       "symbol": "CRM",
       "name": "Salesforce",
       "sector": "Information Technology",
-      "lastPrice": 183.14,
-      "changePct": -4.8
+      "lastPrice": 182.88,
+      "changePct": -4.93
     }
   ],
   "sectorPerformance": [
     {
       "name": "Information Technology",
-      "avgChangePct": 2.59,
-      "gainers": 51,
+      "avgChangePct": 2.71,
+      "gainers": 52,
       "losers": 23,
-      "total": 74
+      "total": 75
     },
     {
       "name": "Materials",
@@ -143,14 +143,14 @@
       "name": "Utilities",
       "avgChangePct": 0.31,
       "gainers": 21,
-      "losers": 7,
+      "losers": 8,
       "total": 30
     },
     {
       "name": "Real Estate",
-      "avgChangePct": -0.02,
+      "avgChangePct": -0.0,
       "gainers": 17,
-      "losers": 12,
+      "losers": 13,
       "total": 30
     },
     {
@@ -163,7 +163,7 @@
     {
       "name": "Consumer Discretionary",
       "avgChangePct": -0.29,
-      "gainers": 19,
+      "gainers": 18,
       "losers": 28,
       "total": 47
     },
@@ -172,18 +172,18 @@
       "avgChangePct": -0.33,
       "gainers": 25,
       "losers": 34,
-      "total": 60
+      "total": 59
     },
     {
       "name": "Communication Services",
-      "avgChangePct": -1.24,
+      "avgChangePct": -1.23,
       "gainers": 4,
       "losers": 18,
       "total": 22
     },
     {
       "name": "Financials",
-      "avgChangePct": -1.26,
+      "avgChangePct": -1.25,
       "gainers": 13,
       "losers": 62,
       "total": 76
@@ -199,8 +199,8 @@
   "marketMood": "neutral",
   "stats": {
     "gainers": 257,
-    "losers": 237,
-    "neutral": 6,
+    "losers": 239,
+    "neutral": 4,
     "total": 500
   }
 }
