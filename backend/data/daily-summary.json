@@ -1,206 +1,206 @@
 {
-  "generatedAt": "2026-12-05 03:00:05 UTC",
-  "referenceDate": "2026-12-04",
+  "generatedAt": "2026-12-07 18:40:22 UTC",
+  "referenceDate": "2026-12-07",
   "topGainers": [
     {
-      "symbol": "FTNT",
-      "name": "Fortinet",
-      "sector": "Information Technology",
-      "lastPrice": 178.25,
-      "changePct": 8.31
+      "symbol": "COIN",
+      "name": "Coinbase",
+      "sector": "Financials",
+      "lastPrice": 98.93,
+      "changePct": 8.33
     },
     {
-      "symbol": "AKAM",
-      "name": "Akamai Technologies",
-      "sector": "Information Technology",
-      "lastPrice": 108.82,
-      "changePct": 7.28
+      "symbol": "CHTR",
+      "name": "Charter Communications",
+      "sector": "Communication Services",
+      "lastPrice": 160.48,
+      "changePct": 6.78
     },
     {
-      "symbol": "ULTA",
-      "name": "Ulta Beauty",
+      "symbol": "DASH",
+      "name": "DoorDash",
       "sector": "Consumer Discretionary",
-      "lastPrice": 673.89,
-      "changePct": 5.88
+      "lastPrice": 179.37,
+      "changePct": 4.66
     },
     {
-      "symbol": "F",
-      "name": "Ford Motor Company",
-      "sector": "Consumer Discretionary",
-      "lastPrice": 11.98,
-      "changePct": 5.83
-    },
-    {
-      "symbol": "COO",
-      "name": "Cooper Companies (The)",
+      "symbol": "DXCM",
+      "name": "Dexcom",
       "sector": "Health Care",
-      "lastPrice": 61.06,
-      "changePct": 5.68
+      "lastPrice": 75.88,
+      "changePct": 4.63
     },
     {
-      "symbol": "SBAC",
-      "name": "SBA Communications",
-      "sector": "Real Estate",
-      "lastPrice": 181.7,
-      "changePct": 4.58
+      "symbol": "META",
+      "name": "Meta Platforms",
+      "sector": "Communication Services",
+      "lastPrice": 653.55,
+      "changePct": 4.45
     },
     {
-      "symbol": "NUE",
-      "name": "Nucor",
-      "sector": "Materials",
-      "lastPrice": 274.16,
-      "changePct": 4.28
+      "symbol": "CMCSA",
+      "name": "Comcast",
+      "sector": "Communication Services",
+      "lastPrice": 25.36,
+      "changePct": 3.72
     },
     {
-      "symbol": "HRL",
-      "name": "Hormel Foods",
-      "sector": "Consumer Staples",
-      "lastPrice": 20.3,
-      "changePct": 4.05
+      "symbol": "AXON",
+      "name": "Axon Enterprise",
+      "sector": "Industrials",
+      "lastPrice": 379.46,
+      "changePct": 3.36
+    },
+    {
+      "symbol": "DPZ",
+      "name": "Domino's",
+      "sector": "Consumer Discretionary",
+      "lastPrice": 369.18,
+      "changePct": 3.21
     }
   ],
   "topLosers": [
     {
-      "symbol": "COHR",
-      "name": "Coherent Corp.",
+      "symbol": "SNDK",
+      "name": "Sandisk",
       "sector": "Information Technology",
-      "lastPrice": 244.3,
-      "changePct": -9.53
+      "lastPrice": 91.0,
+      "changePct": -11.18
     },
     {
-      "symbol": "ORCL",
-      "name": "Oracle Corporation",
-      "sector": "Information Technology",
-      "lastPrice": 97.52,
-      "changePct": -9.44
+      "symbol": "TSLA",
+      "name": "Tesla, Inc.",
+      "sector": "Consumer Discretionary",
+      "lastPrice": 366.44,
+      "changePct": -10.77
     },
     {
-      "symbol": "MPWR",
-      "name": "Monolithic Power Systems",
-      "sector": "Information Technology",
-      "lastPrice": 1339.74,
-      "changePct": -8.12
+      "symbol": "BE",
+      "name": "Bloom Energy",
+      "sector": "Industrials",
+      "lastPrice": 195.38,
+      "changePct": -9.34
     },
     {
-      "symbol": "AMD",
-      "name": "Advanced Micro Devices",
-      "sector": "Information Technology",
-      "lastPrice": 451.14,
-      "changePct": -8.01
+      "symbol": "VRT",
+      "name": "Vertiv",
+      "sector": "Industrials",
+      "lastPrice": 175.34,
+      "changePct": -8.46
     },
     {
-      "symbol": "AVGO",
-      "name": "Broadcom",
+      "symbol": "GEV",
+      "name": "GE Vernova",
+      "sector": "Industrials",
+      "lastPrice": 725.54,
+      "changePct": -7.59
+    },
+    {
+      "symbol": "MU",
+      "name": "Micron Technology",
       "sector": "Information Technology",
-      "lastPrice": 317.18,
-      "changePct": -7.82
+      "lastPrice": 672.68,
+      "changePct": -7.48
+    },
+    {
+      "symbol": "CRWD",
+      "name": "CrowdStrike",
+      "sector": "Information Technology",
+      "lastPrice": 248.3,
+      "changePct": -7.11
     },
     {
       "symbol": "NVDA",
       "name": "Nvidia",
       "sector": "Information Technology",
-      "lastPrice": 138.81,
-      "changePct": -7.81
-    },
-    {
-      "symbol": "FLEX",
-      "name": "Flex Ltd.",
-      "sector": "Information Technology",
-      "lastPrice": 73.98,
-      "changePct": -7.69
-    },
-    {
-      "symbol": "TER",
-      "name": "Teradyne",
-      "sector": "Information Technology",
-      "lastPrice": 235.6,
-      "changePct": -7.58
+      "lastPrice": 129.89,
+      "changePct": -6.43
     }
   ],
   "sectorPerformance": [
     {
-      "name": "Health Care",
-      "avgChangePct": 1.47,
-      "gainers": 54,
-      "losers": 5,
-      "total": 59
-    },
-    {
-      "name": "Consumer Staples",
-      "avgChangePct": 1.08,
-      "gainers": 28,
-      "losers": 5,
-      "total": 33
-    },
-    {
-      "name": "Real Estate",
-      "avgChangePct": 0.9,
-      "gainers": 24,
-      "losers": 6,
-      "total": 30
-    },
-    {
-      "name": "Materials",
-      "avgChangePct": 0.6,
-      "gainers": 18,
-      "losers": 6,
-      "total": 24
-    },
-    {
-      "name": "Consumer Discretionary",
-      "avgChangePct": 0.27,
-      "gainers": 27,
-      "losers": 20,
-      "total": 47
-    },
-    {
-      "name": "Energy",
-      "avgChangePct": 0.06,
-      "gainers": 12,
-      "losers": 9,
-      "total": 21
-    },
-    {
       "name": "Communication Services",
-      "avgChangePct": -0.05,
-      "gainers": 12,
-      "losers": 10,
+      "avgChangePct": 1.88,
+      "gainers": 21,
+      "losers": 1,
       "total": 22
     },
     {
+      "name": "Consumer Staples",
+      "avgChangePct": 0.04,
+      "gainers": 14,
+      "losers": 19,
+      "total": 33
+    },
+    {
       "name": "Financials",
-      "avgChangePct": -0.4,
-      "gainers": 31,
-      "losers": 45,
+      "avgChangePct": 0.03,
+      "gainers": 38,
+      "losers": 38,
       "total": 76
     },
     {
-      "name": "Utilities",
-      "avgChangePct": -0.46,
-      "gainers": 11,
+      "name": "Real Estate",
+      "avgChangePct": -0.01,
+      "gainers": 12,
       "losers": 18,
       "total": 30
     },
     {
+      "name": "Health Care",
+      "avgChangePct": -0.1,
+      "gainers": 28,
+      "losers": 31,
+      "total": 59
+    },
+    {
+      "name": "Energy",
+      "avgChangePct": -0.18,
+      "gainers": 7,
+      "losers": 12,
+      "total": 21
+    },
+    {
+      "name": "Utilities",
+      "avgChangePct": -0.67,
+      "gainers": 7,
+      "losers": 23,
+      "total": 30
+    },
+    {
+      "name": "Consumer Discretionary",
+      "avgChangePct": -0.72,
+      "gainers": 18,
+      "losers": 28,
+      "total": 47
+    },
+    {
+      "name": "Materials",
+      "avgChangePct": -1.55,
+      "gainers": 0,
+      "losers": 24,
+      "total": 24
+    },
+    {
       "name": "Industrials",
-      "avgChangePct": -0.58,
-      "gainers": 38,
-      "losers": 45,
+      "avgChangePct": -1.64,
+      "gainers": 14,
+      "losers": 69,
       "total": 83
     },
     {
       "name": "Information Technology",
-      "avgChangePct": -2.53,
-      "gainers": 22,
-      "losers": 53,
+      "avgChangePct": -2.29,
+      "gainers": 12,
+      "losers": 63,
       "total": 75
     }
   ],
-  "marketMood": "bullish",
+  "marketMood": "bearish",
   "stats": {
-    "gainers": 277,
-    "losers": 222,
-    "neutral": 1,
+    "gainers": 171,
+    "losers": 326,
+    "neutral": 3,
     "total": 500
   }
 }
