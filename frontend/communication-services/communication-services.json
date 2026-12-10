@@ -1,7 +1,7 @@
 {
   "sector": "Communication Services",
   "count": 22,
-  "generatedAt": "2026-12-09",
+  "generatedAt": "2026-12-10",
   "source": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
   "companies": [
     {
@@ -13,7 +13,7 @@
       "dateAdded": "2006-04-03",
       "cik": 1652044,
       "founded": "1998",
-      "marketCap": 3452892610560,
+      "marketCap": 3343722217472,
       "marketCapClassification": "Mega",
       "dividendYield": 0.31,
       "hasDividend": "Sim"
@@ -27,7 +27,7 @@
       "dateAdded": "2014-04-03",
       "cik": 1652044,
       "founded": "1998",
-      "marketCap": 3406298611712,
+      "marketCap": 3298971877376,
       "marketCapClassification": "Mega",
       "dividendYield": 0.31,
       "hasDividend": "Sim"
@@ -41,7 +41,7 @@
       "dateAdded": "2025-09-22",
       "cik": 1751008,
       "founded": "2012",
-      "marketCap": 145062739968,
+      "marketCap": 145241653248,
       "marketCapClassification": "Large",
       "dividendYield": null,
       "hasDividend": "Não"
@@ -55,9 +55,9 @@
       "dateAdded": "1983-11-30",
       "cik": 732717,
       "founded": "1983 (1885)",
-      "marketCap": 148876066816,
+      "marketCap": 151368564736,
       "marketCapClassification": "Large",
-      "dividendYield": 4.83,
+      "dividendYield": 4.85,
       "hasDividend": "Sim"
     },
     {
@@ -69,7 +69,7 @@
       "dateAdded": "2016-09-08",
       "cik": 1091667,
       "founded": "1993",
-      "marketCap": 32397588480,
+      "marketCap": 31255238656,
       "marketCapClassification": "Large",
       "dividendYield": null,
       "hasDividend": "Não"
@@ -83,9 +83,9 @@
       "dateAdded": "2002-11-19",
       "cik": 1166691,
       "founded": "1963",
-      "marketCap": 95912681472,
+      "marketCap": 93320445952,
       "marketCapClassification": "Large",
-      "dividendYield": 5.25,
+      "dividendYield": 4.83,
       "hasDividend": "Sim"
     },
     {
@@ -97,7 +97,7 @@
       "dateAdded": "2026-03-23",
       "cik": 1415404,
       "founded": "2008",
-      "marketCap": 28239429632,
+      "marketCap": 27407233024,
       "marketCapClassification": "Large",
       "dividendYield": null,
       "hasDividend": "Não"
@@ -111,9 +111,9 @@
       "dateAdded": "2019-03-19",
       "cik": 1754301,
       "founded": "2019",
-      "marketCap": 40258842624,
+      "marketCap": 40202051584,
       "marketCapClassification": "Large",
-      "dividendYield": 0.83,
+      "dividendYield": 0.82,
       "hasDividend": "Sim"
     },
     {
@@ -125,9 +125,9 @@
       "dateAdded": "2019-03-19",
       "cik": 1754301,
       "founded": "2019",
-      "marketCap": 26792824832,
+      "marketCap": 26767517696,
       "marketCapClassification": "Large",
-      "dividendYield": 0.93,
+      "dividendYield": 0.91,
       "hasDividend": "Sim"
     },
     {
@@ -139,7 +139,7 @@
       "dateAdded": "2019-12-23",
       "cik": 1335258,
       "founded": "2010",
-      "marketCap": 45656780800,
+      "marketCap": 45578997760,
       "marketCapClassification": "Large",
       "dividendYield": null,
       "hasDividend": "Não"
@@ -153,7 +153,7 @@
       "dateAdded": "2013-12-23",
       "cik": 1326801,
       "founded": "2004",
-      "marketCap": 1656802115584,
+      "marketCap": 1659869724672,
       "marketCapClassification": "Mega",
       "dividendYield": 0.32,
       "hasDividend": "Sim"
@@ -167,7 +167,7 @@
       "dateAdded": "2010-12-20",
       "cik": 1065280,
       "founded": "1997",
-      "marketCap": 244860223488,
+      "marketCap": 246338502656,
       "marketCapClassification": "Mega",
       "dividendYield": null,
       "hasDividend": "Não"
@@ -181,9 +181,9 @@
       "dateAdded": "2013-08-01",
       "cik": 1564708,
       "founded": "2013 (News Corporation 1980)",
-      "marketCap": 14417366016,
+      "marketCap": 14126926848,
       "marketCapClassification": "Large",
-      "dividendYield": 0.75,
+      "dividendYield": 0.74,
       "hasDividend": "Sim"
     },
     {
@@ -195,9 +195,9 @@
       "dateAdded": "2015-09-18",
       "cik": 1564708,
       "founded": "2013 (News Corporation 1980)",
-      "marketCap": 16255714304,
+      "marketCap": 15852598272,
       "marketCapClassification": "Large",
-      "dividendYield": 0.67,
+      "dividendYield": 0.66,
       "hasDividend": "Sim"
     },
     {
@@ -209,9 +209,9 @@
       "dateAdded": "1997-12-31",
       "cik": 29989,
       "founded": "1986",
-      "marketCap": 25790906368,
+      "marketCap": 25044668416,
       "marketCapClassification": "Large",
-      "dividendYield": 3.39,
+      "dividendYield": 3.37,
       "hasDividend": "Sim"
     },
     {
@@ -223,7 +223,7 @@
       "dateAdded": "2026-08-18",
       "cik": 1713445,
       "founded": "2005",
-      "marketCap": 18712229888,
+      "marketCap": 18058125312,
       "marketCapClassification": "Large",
       "dividendYield": null,
       "hasDividend": "Não"
@@ -237,9 +237,9 @@
       "dateAdded": "1994-09-30",
       "cik": 2041610,
       "founded": "2025 (Paramount Pictures 1912)",
-      "marketCap": 32358686720,
+      "marketCap": 34956460032,
       "marketCapClassification": "Large",
-      "dividendYield": 3.11,
+      "dividendYield": 3.07,
       "hasDividend": "Sim"
     },
     {
@@ -251,9 +251,9 @@
       "dateAdded": "2019-07-15",
       "cik": 1283699,
       "founded": "1994",
-      "marketCap": 171633934336,
+      "marketCap": 170998366208,
       "marketCapClassification": "Large",
-      "dividendYield": 2.77,
+      "dividendYield": 2.83,
       "hasDividend": "Sim"
     },
     {
@@ -265,7 +265,7 @@
       "dateAdded": "2018-03-19",
       "cik": 946581,
       "founded": "1993",
-      "marketCap": 44875071488,
+      "marketCap": 42272804864,
       "marketCapClassification": "Large",
       "dividendYield": null,
       "hasDividend": "Não"
@@ -279,7 +279,7 @@
       "dateAdded": "2025-03-24",
       "cik": 1973266,
       "founded": "2023",
-      "marketCap": 40324317184,
+      "marketCap": 39296454656,
       "marketCapClassification": "Large",
       "dividendYield": 1.52,
       "hasDividend": "Sim"
@@ -293,9 +293,9 @@
       "dateAdded": "1983-11-30",
       "cik": 732712,
       "founded": "1983 (1877)",
-      "marketCap": 198111789056,
+      "marketCap": 198982156288,
       "marketCapClassification": "Large",
-      "dividendYield": 5.81,
+      "dividendYield": 5.77,
       "hasDividend": "Sim"
     },
     {
@@ -307,11 +307,11 @@
       "dateAdded": "1976-06-30",
       "cik": 1744489,
       "founded": "1923",
-      "marketCap": 227458318336,
+      "marketCap": 226160214016,
       "marketCapClassification": "Mega",
       "dividendYield": 1.5,
       "hasDividend": "Sim"
     }
   ],
-  "liveUpdatedAt": "2026-12-09 20:05:04 +0000"
+  "liveUpdatedAt": "2026-12-10 22:03:03 +0000"
 }
