@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16 01:59:36 UTC",
-  "referenceDate": "2026-12-14",
+  "generatedAt": "2026-12-16 09:35:18 UTC",
+  "referenceDate": "2026-12-15",
   "topGainers": [
     {
       "symbol": "SKYD",
@@ -169,7 +169,7 @@
     },
     {
       "name": "Industrials",
-      "avgChangePct": -1.06,
+      "avgChangePct": -1.08,
       "gainers": 15,
       "losers": 67,
       "total": 83
